@@ -63,7 +63,7 @@ No permission, no account, no analytics, no ads, no network access. The app coll
 
 ## Licence and credits
 
-All rights reserved: see [LICENSE](LICENSE) and [NOTICE](NOTICE). The release files published before this change keep the licence they were published under (CC BY 4.0), as the NOTICE explains. The app's **About** screen also lists the third-party licences, which stay as the NOTICE gives them.
+See [LICENSE](LICENSE) and [NOTICE](NOTICE). This repository is "All rights reserved", except for the permission to download, install and run the release files that LICENSE grants. Earlier versions keep the licence they were published under, as the NOTICE explains. The app's **About** screen also lists the third-party licences, which stay as the NOTICE gives them.
 
 ## Support
 
