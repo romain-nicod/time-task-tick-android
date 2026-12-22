@@ -63,7 +63,7 @@ No permission, no account, no analytics, no ads, no network access. The app coll
 
 ## Licence and credits
 
-See [LICENSE](LICENSE) and [NOTICE](NOTICE). The app's **About** screen also lists the third-party licences: the design system (CC BY 4.0), IBM Plex fonts (SIL OFL 1.1) and Bootstrap Icons (MIT).
+All rights reserved: see [LICENSE](LICENSE) and [NOTICE](NOTICE). The release files published before this change keep the licence they were published under (CC BY 4.0), as the NOTICE explains. The app's **About** screen also lists the third-party licences, which stay as the NOTICE gives them.
 
 ## Support
 
